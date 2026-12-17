@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: dark;
+  --bg: #10120f;
+  --panel: #171a16;
+  --line: #2b2f28;
+  --muted: #898e83;
+  --text: #e8e9e2;
+  --gold: #d7b765;
+  --green: #70bd94;
+  --red: #df7771;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "DM Sans", sans-serif; }
+button, input, select { font: inherit; }
+.shell { max-width: 1180px; margin: auto; padding: 0 56px; }
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font: 800 14px "Manrope", sans-serif; letter-spacing: .14em; }
+.brand-mark { width: 31px; height: 31px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); font: 700 14px Georgia, serif; }
+.brand-sub { display: block; margin-top: 3px; color: var(--muted); font: 500 8px "DM Mono", monospace; letter-spacing: .2em; }
+.live-status, .section-kicker, .timeframe { font: 500 10px "DM Mono", monospace; letter-spacing: .1em; }
+.live-status { display: flex; align-items: center; gap: 9px; color: #b6baaf; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px #70bd9466; }
+.intro { padding: 47px 0 28px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; color: var(--gold); font: 500 10px "DM Mono", monospace; letter-spacing: .15em; }
+.gold-line { width: 22px; height: 1px; background: var(--gold); }
+h1 { margin: 17px 0 10px; font: 600 clamp(36px, 4vw, 50px)/1.07 "Manrope", sans-serif; letter-spacing: -.055em; }
+h1 span { color: var(--gold); }
+.intro p { max-width: 620px; margin: 0; color: #a4a89e; font-size: 14px; line-height: 1.65; }
+.chart-panel, .panel { overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }
+.chart-heading { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 19px; border-bottom: 1px solid var(--line); }
+.asset { display: flex; align-items: center; gap: 11px; }
+.gold-icon { width: 33px; height: 33px; display: grid; place-items: center; border-radius: 50%; background: #d7b765; color: #211d10; font: 700 12px Georgia, serif; }
+.asset strong { display: block; font: 600 11px "Manrope", sans-serif; letter-spacing: .06em; }
+.asset small { display: block; margin-top: 4px; color: var(--muted); font: 9px "DM Mono", monospace; }
+.timeframe { padding: 7px 9px; border: 1px solid #393d34; border-radius: 3px; color: #c3c4ba; }
+.tradingview-widget-container { height: 510px; background: #11130f; }
+#tradingview_chart { width: 100%; height: 100%; }
+.chart-footnote { margin: 0; padding: 10px 15px; border-top: 1px solid var(--line); color: #85897e; font-size: 10px; line-height: 1.5; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr); gap: 16px; margin: 17px 0 38px; }
+.plan-panel { padding: 20px; }
+.section-kicker { color: var(--gold); }
+h2 { margin: 8px 0; font: 600 17px "Manrope", sans-serif; letter-spacing: -.02em; }
+.panel-description { margin: 0 0 17px; color: #a0a499; font-size: 11px; line-height: 1.6; }
+#plan-form { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+#plan-form label { display: grid; gap: 6px; color: #b9bcb2; font-size: 10px; }
+.direction-label { grid-column: 1 / -1; }
+#plan-form input, #plan-form select { min-width: 0; width: 100%; height: 37px; padding: 0 10px; border: 1px solid #393d34; border-radius: 4px; outline: 0; background: #11130f; color: var(--text); font: 11px "DM Mono", monospace; }
+#plan-form input:focus, #plan-form select:focus { border-color: var(--gold); }
+.plan-inputs { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.copy-button { grid-column: 1 / -1; height: 40px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #bca057; border-radius: 4px; background: #d7b765; color: #171710; font-size: 11px; font-weight: 700; cursor: pointer; }
+.copy-button:hover { background: #e1c779; }
+.form-message { grid-column: 1 / -1; min-height: 15px; margin: -5px 0 0; color: var(--green); font-size: 10px; }
+.form-message.error { color: var(--red); }
+.method-card { display: flex; align-items: flex-start; gap: 11px; padding: 18px; border: 1px solid #39362b; border-radius: 6px; background: #191811; }
+.method-icon { width: 18px; height: 18px; flex: 0 0 18px; display: grid; place-items: center; border: 1px solid #9a8050; border-radius: 50%; color: var(--gold); font: 11px Georgia, serif; }
+.method-card strong { color: #d5c594; font-size: 11px; font-weight: 600; }
+.method-card p { margin: 7px 0 0; color: #969589; font-size: 10px; line-height: 1.65; }
+footer { display: flex; justify-content: space-between; gap: 15px; padding: 16px 0 24px; border-top: 1px solid var(--line); color: #656a60; font: 9px "DM Mono", monospace; letter-spacing: .08em; }
+
+@media (max-width: 720px) {
+  .shell { padding: 0 19px; }
+  .intro { padding-top: 38px; }
+  .tradingview-widget-container { height: 420px; }
+  .workspace { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .shell { padding: 0 13px; }
+  .topbar { height: 66px; }
+  .live-status { font-size: 8px; }
+  .intro p { font-size: 12px; }
+  .tradingview-widget-container { height: 360px; }
+  .plan-inputs { grid-template-columns: 1fr; }
+  footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
